@@ -89,7 +89,7 @@ export const cursos = [
     "finish": true,
     "public": true
   },
- {
+ /*{
     "id": 9,
     "cap": "",
     "title": "Computación en solo 1 año",
