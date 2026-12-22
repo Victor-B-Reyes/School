@@ -113,13 +113,9 @@ const CursosComponent = () => {
 
     return (
         <div>
-            <Header />
-            <div className="min-h-screen bg-gray-50 text-gray-800">
+            <div className=" bg-gray-50 text-gray-800">
                 <main>
-                    <h1 className="py-4 text-center text-4xl font-bold text-white" id="Cursos">
-                        Si tu institucion necesita ayuda
-                    </h1>
-                    <div className="container mx-auto grid gap-6 px-4 py-8 md:grid-cols-2">
+                    <div className="container grid gap-6 px-4 py-8 md:grid-cols-2">
                         {cursosData.map((curso) => (
                             <div key={curso.id} className="flex flex-col rounded-lg bg-white p-6 shadow-md">
                                 <h2 className="text-2xl font-bold text-gray-800">{curso.title}</h2>
@@ -158,7 +154,7 @@ const CursosComponent = () => {
                             X
                         </button>
 
-                        <div className="grid max-h-[90vh] overflow-y-auto lg:grid-cols-2">
+                        <div className="grid lg:grid-cols-2">
                             <section className="border-b border-gray-200 p-4 lg:border-b-0 lg:border-r">
                                 <div className="mb-4 flex items-start justify-between gap-4">
                                     <div>
@@ -317,7 +313,6 @@ const CursosComponent = () => {
                 </div>
             )}
 
-            <Footer />
         </div>
     );
 };

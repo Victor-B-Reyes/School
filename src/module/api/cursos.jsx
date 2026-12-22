@@ -1,5 +1,5 @@
 export const cursosData = [
-  {
+  /*{
     "id": 1,
     "title": "Curso de IoT con ESP32",
     "identifier": "iot-esp32",
@@ -7,7 +7,7 @@ export const cursosData = [
     "nivel": "Intermedio",
     "horas": 18,
     "pdf": "pdf/iot-esp32.pdf"
-  },
+  },*/
   {
     "id": 2,
     "title": "Curso Desarrollo FrontEnd",

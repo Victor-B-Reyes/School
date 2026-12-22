@@ -8,6 +8,7 @@ import Footer from "../../layout/fooder";
 import Header from "../../layout/header";
 import Navbar from "../../layout/navbar";
 import { Mail, MessageCircle, Youtube, Instagram, Facebook } from "lucide-react";
+import CursosComponent from "../../component/cursosComponent";
 
 
 function HomePage(){
@@ -62,7 +63,8 @@ function HomePage(){
                     ): null)}
                 </div> 
                 : <Outlet />}
-                </div>
+                </div><h1 className="text-4xl font-bold text-center py-4 pt-12 text-white" id="Cursos">Cursos</h1>
+                <CursosComponent />
                 <div className="w-full text-gray-800 bg-cover bg-center" style={{ backgroundImage: "url(./server.jpg)" }}>
                     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10">
                         <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
